@@ -1,0 +1,15 @@
+{
+  "active_layer_idx": 1,
+  "layers": [
+    {
+      "name": "Layer 1",
+      "visible": true,
+      "strokes": []
+    },
+    {
+      "name": "Layer 2",
+      "visible": true,
+      "strokes": []
+    }
+  ]
+}

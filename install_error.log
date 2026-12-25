@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "d:\CET300\CET300 Virtual Gesture Air Canvas\VirtualGestureAirCanvas.pyw", line 92, in install_requirements
+    subprocess.check_call([python_exe, "-m", "pip", "install", "--upgrade", "pip", "setuptools", "wheel"])
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 369, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['venv\\Scripts\\python.exe', '-m', 'pip', 'install', '--upgrade', 'pip', 'setuptools', 'wheel']' returned non-zero exit status 1.
